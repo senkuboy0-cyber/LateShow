@@ -1,0 +1,70 @@
+name: Build CloudStream Plugin
+
+on:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: "17"
+          distribution: "temurin"
+
+      - name: Make gradlew executable
+        run: chmod +x ./gradlew
+
+      - name: Build and Generate
+        run: |
+          ./gradlew Hamster:make
+          ./gradlew ViralLinks:make
+          ./gradlew Wow:make
+          ./gradlew WowUncut:make
+          ./gradlew onetv:make
+          ./gradlew FreeVideos:make
+          ./gradlew FullTo:make
+          ./gradlew Vipporns:make
+          ./gradlew VideosFree:make
+          ./gradlew FreeWatch:make
+          ./gradlew makePluginsJson
+          
+          mkdir -p build_output
+          cp Hamster/build/*.cs3 build_output/ || true
+          cp ViralLinks/build/*.cs3 build_output/ || true
+          cp Wow/build/*.cs3 build_output/ || true
+          cp WowUncut/build/*.cs3 build_output/ || true
+          cp onetv/build/*.cs3 build_output/ || true
+          cp FreeVideos/build/*.cs3 build_output/ || true
+          cp FullTo/build/*.cs3 build_output/ || true
+          cp Vipporns/build/*.cs3 build_output/ || true
+          cp VideosFree/build/*.cs3 build_output/ || true
+          cp FreeWatch/build/*.cs3 build_output/ || true
+          cp build/plugins.json build_output/plugins.json
+          
+          echo '{
+            "name": "LateShow 18+",
+            "iconUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/LateShow/refs/heads/main/assets/icons/Fliex.png",
+            "description": "NSFW Extensions for CloudStream",
+            "manifestVersion": 1,
+            "pluginLists": [
+              "https://raw.githubusercontent.com/senkuboy0-cyber/LateShow/builds/plugins.json"
+            ]
+          }' > build_output/repo.json
+
+      - name: Deploy to builds branch
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: builds
+          folder: build_output
+          clean: false
+          token: ${{ secrets.GITHUB_TOKEN }}
+          

@@ -158,29 +158,6 @@
         "jarHash": "sha256-0a929d6d66adc9100b286997cefbb150fd510341461951e9de1687a13f2dc1b4"
     },
     {
-        "url": "https://raw.githubusercontent.com/senkuboy0-cyber/LateShow/builds/ViralLinks.cs3",
-        "status": 1,
-        "version": 2,
-        "name": "ViralLinks",
-        "internalName": "ViralLinks",
-        "authors": [
-            "Cloudstream Extension"
-        ],
-        "description": "ViralLinks",
-        "fileSize": 15477,
-        "repositoryUrl": "https://github.com/senkuboy0-cyber/LateShow",
-        "language": "en",
-        "tvTypes": [
-            "Others"
-        ],
-        "iconUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQvNXfZt7ctszD6Fy_FwU7NfcyxIEZ6uW6asTw_5cMPS38hkm65bQdzb2bCD-86XfOUVmp5xjOANaefT4ZdWSCf_picqYtsAN5McX_3gVEfdVa5EA4h9e2noiaNLwUhMK8VaGx1mQGI_7TCnpmEI3LxtgNPeVpKsojjSbqSZh50VbyrTiP7_2KOIusBBsC/s1024/1000073990.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-25108a89f2b519938d1d9a5ac051b939b5a6f01a7c80f85a4b2aa11aea411e0c",
-        "jarFileSize": 70119,
-        "jarUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/LateShow/builds/ViralLinks.jar",
-        "jarHash": "sha256-ad84c5fccbc059fc1730962ed2bb342276dcf246a232bb782413583fc0c8e062"
-    },
-    {
         "url": "https://raw.githubusercontent.com/senkuboy0-cyber/LateShow/builds/Wow.cs3",
         "status": 1,
         "version": 19,

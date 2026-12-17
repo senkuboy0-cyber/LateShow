@@ -26,7 +26,6 @@ jobs:
       - name: Build and Generate
         run: |
           ./gradlew Hamster:make
-          ./gradlew ViralLinks:make
           ./gradlew Wow:make
           ./gradlew WowUncut:make
           ./gradlew onetv:make
@@ -39,7 +38,6 @@ jobs:
           
           mkdir -p build_output
           cp Hamster/build/*.cs3 build_output/ || true
-          cp ViralLinks/build/*.cs3 build_output/ || true
           cp Wow/build/*.cs3 build_output/ || true
           cp WowUncut/build/*.cs3 build_output/ || true
           cp onetv/build/*.cs3 build_output/ || true

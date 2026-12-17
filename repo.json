@@ -1,0 +1,9 @@
+{
+  "name": "LateShow 18+",
+  "iconUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/LateShow/refs/heads/main/assets/icons/Fliex.png",
+  "description": "NSFW Extensions for CloudStream",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/senkuboy0-cyber/LateShow/builds/plugins.json"
+  ]
+}
